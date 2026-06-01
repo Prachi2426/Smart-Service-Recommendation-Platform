@@ -87,7 +87,7 @@ PostgreSQL Database
 
 ### Services Page
 
-![Services](screenshots/servicepage.png)
+![Services](screenshots/sevicepage.png)
 
 ### Service Details
 
@@ -119,7 +119,7 @@ PostgreSQL Database
 
 ### Appointment Recommendations
 
-![Recommendations](screenshots/appointment_recommendation.png)
+![Recommendations](screenshots/appoinment_recommandation.png)
 
 ---
 
